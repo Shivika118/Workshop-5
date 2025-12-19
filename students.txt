@@ -1,0 +1,3 @@
+Shivika Shrestha|shivika@gmail.com|swimming,reading
+ela|ela@gmail.com|swimming,reading
+james|james@gmail.com|dancing,rapping
